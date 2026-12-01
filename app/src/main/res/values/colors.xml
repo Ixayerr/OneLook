@@ -4,6 +4,11 @@
     <color name="turquoise">#5BC7CE</color>
     <color name="deep_blue">#0F2851</color>
     <color name="cold_grey">#415371</color>
+    <color name="hint_grey">#9AA3B5</color>
+    <color name="lilac_petals">#FAFAFF</color>
+    <color name="lilac_petals_dark">#F0F1F9</color>
+    <color name="error_red">#E5484D</color>
+    <color name="success_green">#30A46C</color>
 
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
