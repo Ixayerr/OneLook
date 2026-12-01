@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="purple">#585CE5</color>
+    <color name="turquoise">#5BC7CE</color>
+    <color name="deep_blue">#0F2851</color>
+    <color name="cold_grey">#415371</color>
+
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
