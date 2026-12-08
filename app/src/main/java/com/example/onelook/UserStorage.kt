@@ -39,11 +39,20 @@ class UserStorage(context: Context) {
         preferences.edit { putBoolean(KEY_LOGGED_IN, loggedIn) }
     }
 
+    fun isOnboardingSeen(): Boolean {
+        return preferences.getBoolean(KEY_ONBOARDING_SEEN, false)
+    }
+
+    fun setOnboardingSeen(seen: Boolean) {
+        preferences.edit { putBoolean(KEY_ONBOARDING_SEEN, seen) }
+    }
+
     companion object {
         private const val PREF_NAME = "user_storage"
         private const val KEY_NAME = "name"
         private const val KEY_EMAIL = "email"
         private const val KEY_PASSWORD = "password"
         private const val KEY_LOGGED_IN = "logged_in"
+        private const val KEY_ONBOARDING_SEEN = "onboarding_seen"
     }
 }

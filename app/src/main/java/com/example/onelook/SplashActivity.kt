@@ -23,7 +23,9 @@ class SplashActivity : AppCompatActivity() {
         val userStorage = UserStorage(this)
 
         Handler(Looper.getMainLooper()).postDelayed({
-            if (userStorage.isLoggedIn()) {
+            if (!userStorage.isOnboardingSeen()) {
+                startActivity(Intent(this, OnboardingActivity::class.java))
+            } else if (userStorage.isLoggedIn()) {
                 startActivity(Intent(this, MainActivity::class.java))
             } else {
                 startActivity(Intent(this, SignInActivity::class.java))
