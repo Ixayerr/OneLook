@@ -1,3 +1,70 @@
 <resources>
     <string name="app_name">OneLook</string>
+    <string name="splash_title">Welcome to\nOneLook</string>
+    <string name="splash_subtitle">Just take a look and take action!</string>
+    <string name="lets_start">Let\'s start</string>
+
+    <string name="sign_in_title">Welcome back</string>
+    <string name="sign_up_title">Create an account</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">E-mail</string>
+    <string name="password">Password</string>
+    <string name="name_hint">Enter your name</string>
+    <string name="email_hint">Enter your e-mail here</string>
+    <string name="password_hint">Place the password here</string>
+    <string name="forgot_password">Forgot your password?</string>
+    <string name="log_in">Log in</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="or">Or</string>
+    <string name="no_account">Don\'t have an account yet?</string>
+    <string name="sign_up_link">Sign up</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="login_link">Login</string>
+    <string name="rule_length">At least 8 characters</string>
+    <string name="rule_case">Both uppercase and lowercase characters</string>
+    <string name="rule_number">At least one number or symbol</string>
+    <string name="terms">By continuing you accept our Privacy Policy and Term of Use</string>
+    <string name="show_password">Show password</string>
+
+    <string name="skip_intro">Skip intro</string>
+    <string name="next">Next</string>
+    <string name="onboarding_title_1">Keep calm and stay\nin control</string>
+    <string name="onboarding_text_1">You can check your health with just one look.</string>
+    <string name="onboarding_title_2">Don\'t miss a single\npill, ever!</string>
+    <string name="onboarding_text_2">Plan your supplementation in details.</string>
+    <string name="onboarding_title_3">Exercise more\n&amp; breathe better</string>
+    <string name="onboarding_text_3">Learn, measure, set daily goals.</string>
+
+    <string name="error_sign_up">Some fields has incorrect data</string>
+    <string name="error_sign_in">Email or password incorrect</string>
+    <string name="coming_soon">Coming soon</string>
+
+    <string name="greeting">Hi %1$s!</string>
+    <string name="notifications">Notifications</string>
+    <string name="health_stats">Health stats</string>
+    <string name="weekly">Weekly</string>
+    <string name="breath_rate">Breath Rate</string>
+    <string name="breath_rate_value">12 BrPM</string>
+    <string name="heart_rate">Heart Rate</string>
+    <string name="heart_rate_value">68 BPM</string>
+    <string name="blood_pressure">Blood Pressure</string>
+    <string name="blood_pressure_value">122 / 80</string>
+    <string name="todo_list">To-do list</string>
+    <string name="add_task">Add task</string>
+    <string name="breath_training">Breath training</string>
+    <string name="continue_exercise">Continue exercise</string>
+    <string name="breath_progress">51%</string>
+    <string name="omega_3">Omega 3</string>
+    <string name="omega_3_dose">1 pill after meal</string>
+    <string name="vitamin_d">Vitamin D</string>
+    <string name="vitamin_d_dose">1 sashet before meal</string>
+    <string name="step_goal">Step Goal</string>
+    <string name="steps_current">4 456</string>
+    <string name="steps_goal">10 000</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_activity">Activity</string>
+    <string name="menu_statistics">Statistics</string>
+    <string name="menu_settings">Settings</string>
+    <string name="log_out">Log out</string>
 </resources>

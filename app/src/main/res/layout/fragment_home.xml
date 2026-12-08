@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lilac_petals"
+    tools:context=".HomeFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- шапка: логотип і дзвіночок -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="start|center_vertical"
+                android:importantForAccessibility="no"
+                android:src="@drawable/brand_logo" />
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="end|center_vertical"
+                android:background="@drawable/bell_bg"
+                android:contentDescription="@string/notifications"
+                android:elevation="2dp"
+                android:padding="9dp"
+                android:src="@drawable/ic_bell" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/greetingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/noto_sans_bold"
+            android:textColor="@color/deep_blue"
+            android:textSize="30sp"
+            tools:text="Hi Madison!" />
+
+        <!-- Health stats -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/health_stats" />
+
+            <TextView
+                style="@style/SectionLink"
+                android:drawableStart="@drawable/ic_calendar"
+                android:text="@string/weekly" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    style="@style/HealthCard"
+                    android:background="@drawable/card_breath_bg">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:background="@drawable/icon_box_bg"
+                            android:importantForAccessibility="no"
+                            android:padding="9dp"
+                            android:src="@drawable/ic_lungs" />
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="end"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_arrow_long" />
+                    </FrameLayout>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        style="@style/HealthCardLabel"
+                        android:text="@string/breath_rate" />
+
+                    <TextView
+                        style="@style/HealthCardValue"
+                        android:text="@string/breath_rate_value" />
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/HealthCard"
+                    android:layout_marginStart="12dp"
+                    android:background="@drawable/card_heart_bg">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:background="@drawable/icon_box_bg"
+                            android:importantForAccessibility="no"
+                            android:padding="9dp"
+                            android:src="@drawable/ic_heart_pulse" />
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="end"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_arrow_long" />
+                    </FrameLayout>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        style="@style/HealthCardLabel"
+                        android:text="@string/heart_rate" />
+
+                    <TextView
+                        style="@style/HealthCardValue"
+                        android:text="@string/heart_rate_value" />
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/HealthCard"
+                    android:layout_marginStart="12dp"
+                    android:background="@drawable/card_pressure_bg">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:background="@drawable/icon_box_bg"
+                            android:importantForAccessibility="no"
+                            android:padding="9dp"
+                            android:src="@drawable/ic_blood_pressure" />
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="end"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_arrow_long" />
+                    </FrameLayout>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        style="@style/HealthCardLabel"
+                        android:text="@string/blood_pressure" />
+
+                    <TextView
+                        style="@style/HealthCardValue"
+                        android:text="@string/blood_pressure_value" />
+                </LinearLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- To-do list -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:text="@string/todo_list" />
+
+            <TextView
+                style="@style/SectionLink"
+                android:drawableStart="@drawable/ic_plus_circle"
+                android:text="@string/add_task" />
+        </LinearLayout>
+
+        <!-- Breath training -->
+        <LinearLayout style="@style/TaskCard">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_wind" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TaskTitle"
+                    android:text="@string/breath_training" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/pill_button_bg"
+                    android:fontFamily="@font/noto_sans_regular"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="4dp"
+                    android:text="@string/continue_exercise"
+                    android:textColor="@color/purple"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:progress="51"
+                    app:indicatorColor="@color/turquoise"
+                    app:indicatorSize="38dp"
+                    app:trackColor="@color/turquoise_light"
+                    app:trackThickness="3dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/noto_sans_bold"
+                    android:text="@string/breath_progress"
+                    android:textColor="@color/deep_blue"
+                    android:textSize="10sp" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Omega 3 -->
+        <LinearLayout style="@style/TaskCard">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_pill" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TaskTitle"
+                    android:text="@string/omega_3" />
+
+                <TextView
+                    style="@style/TaskSubtitle"
+                    android:text="@string/omega_3_dose" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_check_filled" />
+        </LinearLayout>
+
+        <!-- Vitamin D -->
+        <LinearLayout style="@style/TaskCard">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_pill" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TaskTitle"
+                    android:text="@string/vitamin_d" />
+
+                <TextView
+                    style="@style/TaskSubtitle"
+                    android:text="@string/vitamin_d_dose" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_circle_empty" />
+        </LinearLayout>
+
+        <!-- Step Goal -->
+        <LinearLayout style="@style/TaskCard">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_walk" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TaskTitle"
+                    android:text="@string/step_goal" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <TextView
+                        style="@style/TaskSubtitle"
+                        android:layout_marginTop="0dp"
+                        android:text="@string/steps_current"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        style="@style/TaskSubtitle"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="0dp"
+                        android:text="@string/steps_goal"
+                        android:textSize="10sp" />
+                </FrameLayout>
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:progress="45"
+                    app:indicatorColor="@color/turquoise"
+                    app:trackColor="@color/turquoise_light"
+                    app:trackCornerRadius="3dp"
+                    app:trackThickness="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
