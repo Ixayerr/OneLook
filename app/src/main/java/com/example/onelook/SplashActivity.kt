@@ -2,14 +2,20 @@ package com.example.onelook
 
 import android.content.Intent
 import android.os.Bundle
-import android.os.Handler
-import android.os.Looper
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.launch
 
 class SplashActivity : AppCompatActivity() {
+
+    private val viewModel: SplashViewModel by viewModels()
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -20,21 +26,25 @@ class SplashActivity : AppCompatActivity() {
             insets
         }
 
-        val userStorage = UserStorage(this)
-
-        Handler(Looper.getMainLooper()).postDelayed({
-            if (!userStorage.isOnboardingSeen()) {
-                startActivity(Intent(this, OnboardingActivity::class.java))
-            } else if (userStorage.isLoggedIn()) {
-                startActivity(Intent(this, MainActivity::class.java))
-            } else {
-                startActivity(Intent(this, SignInActivity::class.java))
+        // Activity тільки слухає ViewModel і відкриває потрібний екран
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                viewModel.destination.collect { destination ->
+                    if (destination != null) {
+                        openScreen(destination)
+                    }
+                }
             }
-            finish()
-        }, SPLASH_DELAY)
+        }
     }
 
-    companion object {
-        private const val SPLASH_DELAY = 1000L
+    private fun openScreen(destination: SplashDestination) {
+        val screen = when (destination) {
+            SplashDestination.ONBOARDING -> OnboardingActivity::class.java
+            SplashDestination.SIGN_IN -> SignInActivity::class.java
+            SplashDestination.MAIN -> MainActivity::class.java
+        }
+        startActivity(Intent(this, screen))
+        finish()
     }
 }

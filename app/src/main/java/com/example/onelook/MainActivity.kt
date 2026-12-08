@@ -1,18 +1,17 @@
 package com.example.onelook
 
-import android.content.Intent
 import android.os.Bundle
-import android.widget.Button
-import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
 
-    private lateinit var greetingText: TextView
-    private lateinit var buttonLogOut: Button
+    private lateinit var bottomNavigation: BottomNavigationView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -24,18 +23,14 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        val userStorage = UserStorage(this)
+        bottomNavigation = findViewById(R.id.bottomNavigation)
 
-        greetingText = findViewById(R.id.greetingText)
-        buttonLogOut = findViewById(R.id.buttonLogOut)
+        // NavController керує фрагментами всередині NavHostFragment
+        val navHostFragment = supportFragmentManager
+            .findFragmentById(R.id.navHostFragment) as NavHostFragment
+        val navController = navHostFragment.navController
 
-        val user = userStorage.getUser()
-        greetingText.text = getString(R.string.greeting, user?.name ?: "")
-
-        buttonLogOut.setOnClickListener {
-            userStorage.setLoggedIn(false)
-            startActivity(Intent(this, SignInActivity::class.java))
-            finish()
-        }
+        // натискання на іконку нижньої панелі відкриває фрагмент з таким самим id у nav_graph
+        bottomNavigation.setupWithNavController(navController)
     }
 }

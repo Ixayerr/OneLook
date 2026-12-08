@@ -11,4 +11,80 @@
         <item name="android:textColor">@color/cold_grey</item>
         <item name="android:textSize">12sp</item>
     </style>
+
+    <style name="BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/nav_indicator</item>
+    </style>
+
+    <!-- картка показника здоров'я на головному екрані -->
+    <style name="HealthCard">
+        <item name="android:layout_width">128dp</item>
+        <item name="android:layout_height">150dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="HealthCardLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/noto_sans_regular</item>
+        <item name="android:textColor">@color/cold_grey</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="HealthCardValue">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:fontFamily">@font/noto_sans_bold</item>
+        <item name="android:textColor">@color/deep_blue</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- картка завдання у списку To-do -->
+    <style name="TaskCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/card_white_bg</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="TaskTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/noto_sans_bold</item>
+        <item name="android:textColor">@color/deep_blue</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TaskSubtitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:fontFamily">@font/noto_sans_regular</item>
+        <item name="android:textColor">@color/cold_grey</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="SectionTitle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:fontFamily">@font/noto_sans_bold</item>
+        <item name="android:textColor">@color/deep_blue</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="SectionLink">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:fontFamily">@font/noto_sans_regular</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textColor">@color/purple</item>
+        <item name="android:textSize">12sp</item>
+    </style>
 </resources>

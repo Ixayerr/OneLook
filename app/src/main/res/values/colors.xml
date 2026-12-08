@@ -10,6 +10,16 @@
     <color name="error_red">#E5484D</color>
     <color name="success_green">#30A46C</color>
     <color name="violet_light">#D0D1FF</color>
+    <color name="card_breath">#C9CBFF</color>
+    <color name="card_heart">#C2ECEE</color>
+    <color name="card_pressure">#FBE2DF</color>
+    <color name="icon_box">#80FFFFFF</color>
+    <color name="nav_indicator">#E4E5FF</color>
+    <color name="turquoise_light">#E3F6F7</color>
+    <color name="circle_grey">#C5CAD8</color>
+    <color name="bg_activity">#E3F6F7</color>
+    <color name="bg_statistics">#FDECEA</color>
+    <color name="bg_settings">#FFF6DB</color>
 
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
