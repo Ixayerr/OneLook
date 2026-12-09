@@ -10,6 +10,7 @@
     <color name="error_red">#E5484D</color>
     <color name="success_green">#30A46C</color>
     <color name="violet_light">#D0D1FF</color>
+    <color name="violet">#A1A3F6</color>
     <color name="card_breath">#C9CBFF</color>
     <color name="card_heart">#C2ECEE</color>
     <color name="card_pressure">#FBE2DF</color>

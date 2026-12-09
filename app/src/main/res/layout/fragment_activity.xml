@@ -3,17 +3,77 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_activity"
-    android:gravity="center"
+    android:background="@color/lilac_petals"
     android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="16dp"
     tools:context=".ActivityFragment">
+
+    <LinearLayout
+        android:id="@+id/backButton"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_arrow_back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:fontFamily="@font/noto_sans_bold"
+            android:text="@string/activities_title"
+            android:textColor="@color/deep_blue"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/start_container_bg"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/startActivityButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/next_button_bg"
+            android:clickable="true"
+            android:drawableEnd="@drawable/ic_arrow_long"
+            android:drawableTint="@color/white"
+            android:focusable="true"
+            android:fontFamily="@font/noto_sans_bold"
+            android:gravity="center"
+            android:paddingStart="48dp"
+            android:paddingEnd="24dp"
+            android:text="@string/start_activity_now"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+    </FrameLayout>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
         android:fontFamily="@font/noto_sans_bold"
-        android:text="@string/menu_activity"
+        android:text="@string/todays_summary"
         android:textColor="@color/deep_blue"
-        android:textSize="30sp" />
+        android:textSize="16sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/activitiesList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        tools:listitem="@layout/item_user_activity" />
 
 </LinearLayout>
